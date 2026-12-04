@@ -1,5 +1,4 @@
 <!-- Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0d1117,100:A78BFA&text=Ernests%20Druvietis&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=Backend%20%26%20full-stack%20developer%20%C2%B7%20Riga%2C%20Latvia&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Ernests Druvietis" />
 
 <div align="center">
 
@@ -23,9 +22,9 @@
 - 🎓 Computer Science student at **Riga Technical University** (2026 – 2029)
 - ⚙️ Focused on **backend, full-stack and DevOps** — mostly **Go** and **TypeScript**
 - 🐧 Daily-drive **Linux** (Arch, CachyOS, Mint) and like knowing how things work underneath
-- 📈 Learning **C++** on the side, working toward systems and low-latency work
+- 📈 Learning **C++** on the side
 - 🌍 Speak Latvian, Russian and English
-- 🎯 Looking for an **intern / junior developer** role in Riga or remote in 2027
+- 🎯 Looking for an **intern / junior developer** role
 
 <br/>
 
